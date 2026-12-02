@@ -18,4 +18,4 @@ def badQuickSort(Array):
             right.append(Array[i])
     left = badQuickSort(left)
     right = badQuickSort(right)
-    return(left + [pivot] + right)
+    return(left + [pivotStore] + right)
