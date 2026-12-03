@@ -1,0 +1,31 @@
+# Scholarship scoring system. Change anything here to change how students are scored.
+# Each line is:  name = math
+# Lines run from top to bottom, so a line can only use names defined above it.
+#
+# Student values you can use:  GPA, volunteer_hours, essay_score
+# Math you can use:            + - * /  ( )  min(a, b)  max(a, b)
+# Comparisons you can use:     <  <=  >  >=  ==  !=  and  or  not
+#
+# Three names are required:  default_n, qualifies, score
+
+# --- Settings ---
+min_hours = 20
+points_per_hour = 0.1
+reduced_points_per_hour = 0.05
+halving_fraction = 0.5
+default_n = 5
+
+# --- Who is allowed on the list ---
+qualifies = volunteer_hours >= min_hours
+
+# --- The score ---
+base = essay_score * GPA
+extra_hours = max(0, volunteer_hours - min_hours)
+
+# Once the volunteer bonus reaches this size, later hours are worth less
+threshold = halving_fraction * base
+full_rate_hours = min(extra_hours, threshold / points_per_hour)
+reduced_rate_hours = extra_hours - full_rate_hours
+
+bonus = full_rate_hours * points_per_hour + reduced_rate_hours * reduced_points_per_hour
+score = base + bonus
