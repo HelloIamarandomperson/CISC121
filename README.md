@@ -155,7 +155,7 @@ Run with `python -m pip install pytest`, then `python -m pytest`. `sorted()` is 
 | What was tried | Result |
 |---|---|
 | Empty list, one item, two items, sorted, reversed, duplicates, 1000 random values | Matches `sorted()` |
-| 3000 equal scores | Sorts with the raised recursion limit |
+| 3000 equal scores | Sorts with raised recursion limit |
 | Moving students to match the sorted scores | Student list unchanged, equal scores keep their order |
 | Replaying the animation log | Ends in the same order as the sort |
 | 19.9 and 20 volunteer hours | Disqualified, then qualified |
