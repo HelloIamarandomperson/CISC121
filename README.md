@@ -142,9 +142,11 @@ Then open the address it prints (usually http://127.0.0.1:7860). `requirements.t
 
 Not used: my Hugging Face account can't create Gradio Spaces, so as instructed the app is deployed on Render instead.
 
-**Live app (Render):** _add the link here_
+**Live app (Render):** https://cisc121-g2ak.onrender.com/
 
-Render settings: Python web service, build command `pip install -r requirements.txt`, start command `python app.py`. The free plan goes to sleep when unused, so the first visit can take about a minute to load.
+**Please note:** the app is on Render's free plan, which puts it to sleep when nobody has used it for a while. If it is asleep, the first visit can show a loading screen for about a minute while it starts up. Please wait for it to finish, and the app will appear on its own.
+
+Render settings: Python web service, build command `pip install -r requirements.txt`, start command `python app.py`.
 
 ## Testing (what you tried + edge cases)
 
